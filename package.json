@@ -78,7 +78,7 @@
     "unirand": "^2.12.2"
   },
   "dependencies": {
-    "@datadog/sketches-js": "^1.0.5",
+    "@datadog/sketches-js": "^2.1.1",
     "@envelop/apollo-server-errors": "^0.0.2",
     "@envelop/core": "^0.5.2",
     "@envelop/depth-limit": "^0.2.1",
